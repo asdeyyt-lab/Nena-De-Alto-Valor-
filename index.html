@@ -1,0 +1,76 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nena de Alto Valor - Novela Visual Interactiva</title>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700&family=Playfair+Display:wght@400;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/game.css">
+</head>
+<body>
+    <header class="main-header">
+        <nav class="header-nav">
+            <button class="nav-btn" onclick="document.getElementById('personajes-screen').classList.remove('hidden')">Personajes</button>
+            <button class="nav-btn" onclick="document.getElementById('creditos-screen').classList.remove('hidden')">Créditos</button>
+        </nav>
+    </header>
+    <div id="app">
+        <div id="menu-title-block" class="menu-title-block" style="display:none">
+            <h1 class="menu-main-title">✦ Nena de Alto Valor ✦</h1>
+            <p class="menu-main-subtitle">con <em>DEMASIADAS</em> cosas fuera de lugar</p>
+        </div>
+        <section id="screen-game" class="screen active">
+            <!-- Fondo dinámico -->
+            <div id="bg" class="background"></div>
+            
+            <!-- Panel de diálogo -->
+            <div class="dialogue-panel">
+                <div id="nameplate" class="nameplate">Narrador</div>
+                <div id="dialogue" class="dialogue">Cargando...</div>
+                <div id="choices" class="choices"></div>
+            </div>
+
+            <!-- Título de final (si aplica) -->
+            <div id="end-title" class="end-title"></div>
+        </section>
+    </div>
+
+    <section id="creditos-screen" class="creditos-screen hidden">
+        <div class="creditos-container">
+            <h1>Créditos</h1>
+            <ul>
+                <li>Nicolas Aguiar</li>
+                <li>Sofia Miranda</li>
+                <li>Daniela Garzon</li>
+            </ul>
+            <button id="volver-menu" class="btn" onclick="document.getElementById('creditos-screen').classList.add('hidden')">Volver</button>
+        </div>
+    </section>
+
+    <section id="personajes-screen" class="creditos-screen hidden">
+      <div class="creditos-container">
+        <h1>Personajes</h1>
+        <div class="personaje">
+          <strong>Karina Miaucia</strong>
+          <p>Karina Miaucia es una gata bisexual con una personalidad intensa y algo caótica. Trabajadora por naturaleza, siempre está buscando avanzar en la vida, aunque muchas veces siente que aún no sabe exactamente en qué etapa está. Entre responsabilidades y dudas existenciales, también le gusta salir, divertirse y explorar nuevas experiencias. Vive constantemente entre la ambición y el impulso de simplemente disfrutar el momento.</p>
+        </div>
+        <div class="personaje">
+          <strong>Jorgito</strong>
+          <p>es un gato lashista que trabaja poniendo pestañas y se gana la vida como puede. Ha tenido múltiples profesiones porque la suerte nunca ha estado del todo de su lado. Es un poco amargado y sarcástico, pero al mismo tiempo tiene una forma extraña de mantenerse optimista. Su personalidad es una mezcla rara entre queja constante y ganas de seguir adelante.</p>
+        </div>
+        <div class="personaje">
+          <strong>Richard Miaus</strong>
+          <p>Es la estrella del fútbol de la selección de Miau Colombia. Guapo, carismático y lleno de actitud, siempre sabe cómo llamar la atención. Tiene una energía magnética que atrae a todos a su alrededor. Aunque su encanto es innegable, también puede ser un poco manipulador cuando quiere conseguir lo que desea.</p>
+        </div>
+        <div class="personaje">
+          <strong>Kika Mieto</strong>
+          <p>es una gata de espíritu libre y vida nocturna intensa. Le encantan las fiestas, las aventuras de una noche y las decisiones impulsivas. Tiene una personalidad explosiva, divertida y algo caótica. Nunca sabes exactamente qué va a hacer después, pero seguro será algo inesperado.</p>
+        </div>
+        <button class="btn" onclick="document.getElementById('personajes-screen').classList.add('hidden')">Volver</button>
+      </div>
+    </section>
+
+    <script src="./js/novel.js"></script>
+</body>
+</html>

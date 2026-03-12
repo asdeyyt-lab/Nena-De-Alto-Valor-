@@ -1,0 +1,181 @@
+{
+  "titulo": "El Embarazo Inesperado",
+  "descripcion": "Una noticia sorprendente en un momento complicado. ¿Cómo reaccionarás?",
+  "imagen": "./assets/embarazo/1Jorgito se entera que está embarazado.png",
+  
+  "inicio": {
+    "texto": "Karina llega emocionada a la casa. Tiene una gran noticia sobre su trabajo con Miau Colombia.",
+    "fondo": "./assets/embarazo/1Jorgito se entera que está embarazado.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_1"
+      }
+    ]
+  },
+
+  "karina_1": {
+    "texto": "Jorgito, tengo algo importante que contarte.",
+    "fondo": "./assets/embarazo/2.Jorgito recibe a Kariña.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_2"
+      }
+    ]
+  },
+
+  "karina_2": {
+    "texto": "Fiché con Miau Colombia. Voy a diseñar las camisetas del equipo.",
+    "fondo": "./assets/embarazo/2.Jorgito recibe a Kariña.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "jorgito_1"
+      }
+    ]
+  },
+
+  "jorgito_1": {
+    "texto": "Ah… sí, sí… Qué bien.",
+    "fondo": "./assets/embarazo/3.Jorgito le dice que está embarazado.png",
+    "character": "jorgito",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_3"
+      }
+    ]
+  },
+
+  "karina_3": {
+    "texto": "Jorgito, es un gran paso para mí.",
+    "fondo": "./assets/embarazo/3.Jorgito le dice que está embarazado.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "jorgito_2"
+      }
+    ]
+  },
+
+  "jorgito_2": {
+    "texto": "Sí, pero… eso no es lo importante ahora.",
+    "fondo": "./assets/embarazo/3.Jorgito le dice que está embarazado.png",
+    "character": "jorgito",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_4"
+      }
+    ]
+  },
+
+  "karina_4": {
+    "texto": "¿Cómo que no?",
+    "fondo": "./assets/embarazo/3.Jorgito le dice que está embarazado.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "jorgito_3"
+      }
+    ]
+  },
+
+  "jorgito_3": {
+    "texto": "Karina… tengo una noticia mucho más grande.",
+    "fondo": "./assets/embarazo/3.Jorgito le dice que está embarazado.png",
+    "character": "jorgito",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_5"
+      }
+    ]
+  },
+
+  "karina_5": {
+    "texto": "¿…?",
+    "fondo": "./assets/embarazo/3.Jorgito le dice que está embarazado.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "jorgito_4"
+      }
+    ]
+  },
+
+  "jorgito_4": {
+    "texto": "Estoy embarazado.",
+    "fondo": "./assets/embarazo/3.Jorgito le dice que está embarazado.png",
+    "character": "jorgito",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_6"
+      }
+    ]
+  },
+
+  "karina_6": {
+    "texto": "¿QUÉ?",
+    "fondo": "./assets/embarazo/4.Kariña se enoja.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "jorgito_5"
+      }
+    ]
+  },
+
+  "jorgito_5": {
+    "texto": "Sí…",
+    "fondo": "./assets/embarazo/3.Jorgito le dice que está embarazado.png",
+    "character": "jorgito",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "decision_1"
+      }
+    ]
+  },
+
+  "decision_1": {
+    "texto": "¿QUÉ HARÁ KARINA?",
+    "fondo": "./assets/embarazo/4.Kariña se enoja.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Celebrar la noticia y organizar un baby shower para Jorgito.",
+        "destino": "final_celebrar"
+      },
+      {
+        "texto": "Ignorar lo que dijo Jorgito y dejar la conversación para irte.",
+        "destino": "final_ignorar"
+      }
+    ]
+  },
+
+  "final_celebrar": {
+    "texto": "Celebras con alegría la noticia de que Jorgito está embarazado. Organizas un baby shower especial para Jorgito.",
+    "fondo": "./assets/embarazo/5.Kariña celebra el embarazo.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Celebración y baby shower para Jorgito 🎉👶"
+  },
+
+  "final_ignorar": {
+    "texto": "Ignoras lo que Jorgito acaba de decir y dejas la conversación para irte. Las cosas quedan sin resolver entre ustedes.",
+    "fondo": "./assets/embarazo/4.Kariña se enoja.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Ignorancia y conflicto 😔"
+  }
+}

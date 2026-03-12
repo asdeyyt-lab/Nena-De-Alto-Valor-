@@ -1,0 +1,157 @@
+{
+  "titulo": "La Boda Perfecta",
+  "descripcion": "Un día especial pero con dudas y recuerdos del pasado. ¿Seguirás adelante o cancelarás todo?",
+  "imagen": "./assets/boda/1.Kariña se alista para el matrimonio.png",
+  
+  "inicio": {
+    "texto": "Después de que Jorgito coordinara todo, por fin tienes tu vestido de novia. Te sientes muy hermosa pero estás pensativa…",
+    "fondo": "./assets/boda/1.Kariña se alista para el matrimonio.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "altar"
+      }
+    ]
+  },
+
+  "altar": {
+    "texto": "Caminando al altar ves a Jorgito con su traje y su panza de embarazo. Te detienes un segundo.",
+    "fondo": "./assets/boda/2.Kariña se encuentra en el altar con Jorgito.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Casarte con Jorgito",
+        "destino": "casarse_jorgito"
+      },
+      {
+        "texto": "Buscar a Richard en Brasilmiaus",
+        "destino": "buscar_richard"
+      }
+    ]
+  },
+
+  "casarse_jorgito": {
+    "texto": "Aceptas y sigues con el matrimonio y la fiesta.",
+    "fondo": "./assets/boda/3.Kariña se casa con Jorgito.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_casarse_jorgito"
+      }
+    ]
+  },
+
+  "final_casarse_jorgito": {
+    "texto": "Formas un hogar con Jorgito y tu hija. Viven juntos una vida llena de amor y responsabilidad.",
+    "fondo": "./assets/boda/4.Kariña forma una familia con Jorgito.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Vida familiar 👨‍👩‍👧‍👦❤️"
+  },
+
+  "buscar_richard": {
+    "texto": "Dejas plantado en el altar a Jorgito y vas corriendo al aeropuerto por el primer vuelo a Brasilmiaus.",
+    "fondo": "./assets/boda/4.Kariña se va de la boda para buscar a Richard.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "llega_brasilmiaus"
+      }
+    ]
+  },
+
+  "llega_brasilmiaus": {
+    "texto": "Llegas allá y le cuentas todo a Richard.",
+    "fondo": "./assets/boda/5.Kariña se encuentra con Richard.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "richard_propuesta"
+      }
+    ]
+  },
+
+  "richard_propuesta": {
+    "texto": "Nena la verdad no te puedo prometer algo serio pero si me gustaría que estuvieras conmigo y disfrutemos de la vida juntos.",
+    "fondo": "./assets/boda/5.Kariña se encuentra con Richard.png",
+    "character": "richard",
+    "opciones": [
+      {
+        "texto": "Aceptar la propuesta de Richard y quedarte con él",
+        "destino": "quedarse_richard"
+      },
+      {
+        "texto": "Regresar y buscar a Jorgito",
+        "destino": "regresar_jorgito"
+      },
+      {
+        "texto": "Elegir quedarte sola",
+        "destino": "quedarse_sola"
+      }
+    ]
+  },
+
+  "quedarse_richard": {
+    "texto": "Vives con Richard en Brasilmiaus y tienes una vida llena de lujos patrocinados por Richard, pero él insiste en ocultar tu relación.",
+    "fondo": "./assets/boda/6.Kariña se queda con Richard.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_richard"
+      }
+    ]
+  },
+
+  "final_richard": {
+    "texto": "Disfrutas de lujos y aventuras, pero siempre en la sombra de Richard.",
+    "fondo": "./assets/boda/6.Kariña se queda con Richard.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Lujos ocultos 💎🌴"
+  },
+
+  "regresar_jorgito": {
+    "texto": "Regresas a tu hogar, pero Jorgito decide que no quiere volver a estar contigo. Sin embargo, eliges estar presente en la crianza de tu hija.",
+    "fondo": "./assets/boda/8.Kariña se separa de Jorgito pero está presenta con su hija.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_regresar"
+      }
+    ]
+  },
+
+  "final_regresar": {
+    "texto": "Reconstruyes tu vida, co-parenting con Jorgito y siendo la mejor madre para tu hija.",
+    "fondo": "./assets/boda/8.Kariña se separa de Jorgito pero está presenta con su hija.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Madre presente 👨‍👧💕"
+  },
+
+  "quedarse_sola": {
+    "texto": "Te vas a vivir a la montaña en una casa pequeña pero acogedora y te vuelves instructora de yoga.",
+    "fondo": "./assets/boda/7.Kariña se elige a si misma.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_sola"
+      }
+    ]
+  },
+
+  "final_sola": {
+    "texto": "Encuentras paz en la montaña. Enseñas yoga y construyes una vida tranquila y plena contigo misma.",
+    "fondo": "./assets/boda/7.Kariña se elige a si misma.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Serenidad en la montaña 🧘‍♀️🏔️"
+  }
+}

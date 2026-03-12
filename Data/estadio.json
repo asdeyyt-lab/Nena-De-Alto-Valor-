@@ -1,0 +1,157 @@
+{
+  "titulo": "Encuentro en el Estadio",
+  "descripcion": "Un encuentro casual que puede cambiar tu vida. ¿Mantendré mi carrera o seguiré mi corazón?",
+  "imagen": "./assets/estadio/1. estadio.png",
+  
+  "inicio": {
+    "texto": "Llegas para revisar que tus diseños estén bien y que las camisetas le queden a la perfección a los jugadores.",
+    "fondo": "./assets/estadio/1. estadio.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "richard_encuentro"
+      }
+    ]
+  },
+
+  "richard_encuentro": {
+    "texto": "El último jugador es Richard Miaus, elige si quieres coquetear o hablarle formalmente.",
+    "fondo": "./assets/estadio/2. karina en el vestuario.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Hablar formalmente",
+        "destino": "formal_richard"
+      },
+      {
+        "texto": "Coquetear",
+        "destino": "coquetea_richard"
+      }
+    ]
+  },
+
+  "formal_richard": {
+    "texto": "Me gusta mucho tu trabajo, te felicito.",
+    "fondo": "./assets/estadio/3.karina y richard vestuario.png",
+    "character": "richard",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_formal_1"
+      }
+    ]
+  },
+
+  "karina_formal_1": {
+    "texto": "Me alegra mucho que te haya gustado Richard, ojalá te vaya bien en el partido.",
+    "fondo": "./assets/estadio/3.karina y richard vestuario.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "richard_formal_2"
+      }
+    ]
+  },
+
+  "richard_formal_2": {
+    "texto": "Gracias Kariña, que estés bien.",
+    "fondo": "./assets/estadio/4. richard sale al partido.png",
+    "character": "richard",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_formal"
+      }
+    ]
+  },
+
+  "final_formal": {
+    "texto": "Richard se va al partido. Tú regresas enfocada en tu carrera y tus diseños.",
+    "fondo": "./assets/estadio/4. richard sale al partido.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Éxito profesional 💼✨"
+  },
+
+  "coquetea_richard": {
+    "texto": "Te quedó bien la camiseta Richard? Se te ve muy bien.",
+    "fondo": "./assets/estadio/3.karina y richard vestuario.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "richard_coquetea_1"
+      }
+    ]
+  },
+
+  "richard_coquetea_1": {
+    "texto": "Muchas gracias Kariña, al final es gracias a ti, eres muy talentosa.",
+    "fondo": "./assets/estadio/3.karina y richard vestuario.png",
+    "character": "richard",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_coquetea_2"
+      }
+    ]
+  },
+
+  "karina_coquetea_2": {
+    "texto": "jajaja eres muy ocurrente Richard.",
+    "fondo": "./assets/estadio/3.karina y richard vestuario.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "richard_coquetea_3"
+      }
+    ]
+  },
+
+  "richard_coquetea_3": {
+    "texto": "Te gustaría ir a un Starbucks de salmón conmigo?",
+    "fondo": "./assets/estadio/3.karina y richard vestuario.png",
+    "character": "richard",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_coquetea_4"
+      }
+    ]
+  },
+
+  "karina_coquetea_4": {
+    "texto": "Si, me encantaría Richard.",
+    "fondo": "./assets/estadio/5.Kariña se maquilla para la cita.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "richard_coquetea_5"
+      }
+    ]
+  },
+
+  "richard_coquetea_5": {
+    "texto": "Mi representante se comunicará contigo para confirmarte la fecha, ya me voy al partido.",
+    "fondo": "./assets/estadio/4. richard sale al partido.png",
+    "character": "richard",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_coquetea"
+      }
+    ]
+  },
+
+  "final_coquetea": {
+    "texto": "Richard se va al partido después de confirmar vuestra cita. Tú quedas emocionada pensando en lo que vendrá.",
+    "fondo": "./assets/estadio/5.Richard y Kariña en la cita.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Cita en Starbucks 💕☕"
+  }
+}

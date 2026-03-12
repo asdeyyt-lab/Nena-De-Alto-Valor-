@@ -1,0 +1,190 @@
+{
+  "titulo": "La Fiesta de Miautron",
+  "descripcion": "Una noche de celebración que pondrá a prueba tus decisiones y tu integridad.",
+  "imagen": "./assets/michitron/2. Kariña sale para celebrar el contrato.png",
+  
+  "inicio": {
+    "texto": "Sales a festejar con tus amigos a celebrar el contrato que hiciste con la selección.",
+    "fondo": "./assets/michitron/1.Haciendo la fila para miautron.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "discoteca"
+      }
+    ]
+  },
+
+  "discoteca": {
+    "texto": "Dentro de la discoteca ves a una gata blanca muy hermosa que llama tu atención.",
+    "fondo": "./assets/michitron/2. Kariña sale para celebrar el contrato.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Quedarte con tus amigos",
+        "destino": "quedar_amigos"
+      },
+      {
+        "texto": "Acercarte a hablarle",
+        "destino": "acercarse_gata"
+      }
+    ]
+  },
+
+  "quedar_amigos": {
+    "texto": "Se quedan hasta la madrugada con tus amigos.",
+    "fondo": "./assets/michitron/3.final amigos.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_amigos"
+      }
+    ]
+  },
+
+  "final_amigos": {
+    "texto": "Disfrutas la noche con tus amigas y regresas a casa segura y feliz.",
+    "fondo": "./assets/michitron/4.regreso a casa,final amigos.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Noche con amigas 👯💕"
+  },
+
+  "acercarse_gata": {
+    "texto": "Hola, ¿cómo estás? te ves muy hermosa.",
+    "fondo": "./assets/michitron/3. Kariña se acerca a la gata bonita.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "kika_responde"
+      }
+    ]
+  },
+
+  "kika_responde": {
+    "texto": "Gracias preciosa, me llamo Kika Miaus, atentamente la disciplina amor.",
+    "fondo": "./assets/michitron/. Kariña se queda sola con la gata.png",
+    "character": "kika",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "decision_kika"
+      }
+    ]
+  },
+
+  "decision_kika": {
+    "texto": "¿Quieres seguir coqueteando o regresar a casa?",
+    "fondo": "./assets/michitron/. Kariña se queda sola con la gata.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Regresar a casa",
+        "destino": "regresar_casa"
+      },
+      {
+        "texto": "Seguir coqueteando",
+        "destino": "seguir_coqueteando"
+      }
+    ]
+  },
+
+  "regresar_casa": {
+    "texto": "Bueno, que estés bien, pero me tengo que ir.",
+    "fondo": "./assets/michitron/. Kariña se queda sola con la gata.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "jorgito_espera"
+      }
+    ]
+  },
+
+  "jorgito_espera": {
+    "texto": "Te vas a casa, Jorgito la estaba esperando despierto.",
+    "fondo": "./assets/michitron/2. Kariña sale para celebrar el contrato.png",
+    "character": "narrador",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "jorgito_habla"
+      }
+    ]
+  },
+
+  "jorgito_habla": {
+    "texto": "Amor estaba preocupado por ti.",
+    "fondo": "./assets/michitron/2. Kariña sale para celebrar el contrato.png",
+    "character": "jorgito",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "karina_responde_jorgito"
+      }
+    ]
+  },
+
+  "karina_responde_jorgito": {
+    "texto": "Ay amor no se para que me esperabas, vamonos a dormir.",
+    "fondo": "./assets/michitron/2. Kariña sale para celebrar el contrato.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_jorgito"
+      }
+    ]
+  },
+
+  "final_jorgito": {
+    "texto": "Te vas a dormir con Jorgito. La noche termina de manera segura y cercana a quien te ama.",
+    "fondo": "./assets/michitron/2. Kariña sale para celebrar el contrato.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Regreso a Jorgito 💑🏠"
+  },
+
+  "seguir_coqueteando": {
+    "texto": "Wow, que lindo nombre mi amor, te invito algo?",
+    "fondo": "./assets/michitron/4.Kariña con Kika.png",
+    "character": "karina",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "kika_acepta"
+      }
+    ]
+  },
+
+  "kika_acepta": {
+    "texto": "Si, lo tolero.",
+    "fondo": "./assets/michitron/4.Kariña con Kika.png",
+    "character": "kika",
+    "opciones": [
+      {
+        "texto": "Continuar",
+        "destino": "final_kika"
+      }
+    ]
+  },
+
+  "final_kika": {
+    "texto": "Pasas toda la noche con Kika hasta la madrugada.",
+    "fondo": "./assets/michitron/5.final Kika.png",
+    "character": "narrador",
+    "final": true,
+    "summary": "Final: Noche con Kika Miaus 💕✨"
+  }
+}
+  }
+
+  "autocontrol": {
+    "texto": "Decides mantener tu integridad y volver con tus amigas.",
+    "fondo": "./assets/michitron/1. Kariña sale para celebrar el contrato.png",
+    "final": true,
+    "summary": "Final: Autocontrol 💪🌟"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "escenarios": [
+    {
+      "id": "embarazo",
+      "titulo": "El Embarazo Inesperado",
+      "descripcion": "Llegas a casa con una noticia enorme sobre tu carrera y no puedes esperar a contársela a Jorgito. Pero cuando empiezan a hablar, la conversación toma un giro completamente inesperado.",
+      "archivo": "embarazo.json",
+      "imagen": "./assets/embarazo/1Jorgito se entera que está embarazado.png"
+    },
+    {
+      "id": "estadio",
+      "titulo": "Encuentro en el Estadio",
+      "descripcion": "Hoy es el gran día: tus diseños finalmente llegarán al estadio. Mientras revisas que todo esté perfecto, uno de los jugadores más importantes del equipo aparece para probarse la camiseta. La conversación puede quedarse profesional… o volverse algo más interesante.",
+      "archivo": "estadio.json",
+      "imagen": "./assets/estadio/1. estadio.png"
+    },
+    {
+      "id": "miautron",
+      "titulo": "La Fiesta de Miautron",
+      "descripcion": "Después de cerrar el contrato más importante de tu carrera, sales con tus amigos a celebrar en la discoteca más famosa de la ciudad. Música, luces y risas llenan la noche. Pero entre la multitud alguien llama tu atención. ¿Te quedas con tus amigos… o sigues tu curiosidad?",
+      "archivo": "miautron.json",
+      "imagen": "./assets/michitron/1. Kariña sale para celebrar el contrato.png"
+    },
+    {
+      "id": "boda",
+      "titulo": "La Boda Perfecta",
+      "descripcion": "Todo está listo para el gran día. El vestido, los invitados y el altar te esperan mientras caminas hacia una de las decisiones más importantes de tu vida. Pero en el último momento, tu mente comienza a dudar. ¿Seguirás el camino planeado… o cambiarás tu destino?",
+      "archivo": "boda.json",
+      "imagen": "./assets/boda/1.Kariña se alista para el matrimonio.png"
+    }
+  ]
+}
